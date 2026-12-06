@@ -795,12 +795,12 @@ require('lazy').setup({
     config = function() end,
   },
 
-  { -- Load monkeycode colorscheme at startup
+  { -- Load superuser colorscheme at startup
     dir = vim.fn.stdpath 'config',
-    name = 'monkeycode',
+    name = 'superuser',
     priority = 1001,
     config = function()
-      vim.cmd.colorscheme 'monkeycode'
+      vim.cmd.colorscheme 'superuser'
     end,
   },
 
